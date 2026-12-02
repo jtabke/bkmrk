@@ -23,9 +23,10 @@ uv run --locked python -m compileall src
 Alternatively, create and activate a virtual environment, then run
 `python -m pip install -e '.[dev,build]'`.
 This alternative resolves dependencies rather than using the uv lockfile. Run the same
-commands without the `uv run` prefixes. Follow the supported Python endpoints (3.12 and
-3.15); CI also covers Linux, macOS, and Windows. Format only intended files with
-`ruff format <files>`.
+commands without the `uv run` prefixes. PR CI tests Python 3.12 and 3.15 on Linux
+and Windows, and Python 3.12 on Intel macOS. A separate weekly workflow tests both
+Python versions on Apple Silicon and can also run on demand. Format only intended
+files with `ruff format <files>`.
 
 The lockfile includes development/build tools; the runtime stays standard-library-only.
 Dependency resolution has a three-day release-age cooldown locally and in CI. Keep the
