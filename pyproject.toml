@@ -29,7 +29,7 @@ dev = [
     "prek",
     "pytest-cov",
     "pytest>=9.2",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
     "ty==0.0.99",
 ]
 build = [
